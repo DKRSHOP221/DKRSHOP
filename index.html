@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="DKRSHOP — Boutique en ligne. Découvrez notre sélection et commandez facilement sur WhatsApp.">
+  <title>DKRSHOP — Boutique</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="topline">DÉCOUVREZ NOS NOUVEAUTÉS · LIVRAISON DISPONIBLE</div>
+  <header class="header">
+    <button class="icon-btn" id="menuBtn" aria-label="Ouvrir le menu">☰</button>
+    <a class="logo" href="#accueil">DKR<span>SHOP</span></a>
+    <div class="head-actions"><button class="icon-btn" id="searchBtn" aria-label="Rechercher">⌕</button><button class="icon-btn" id="cartBtn" aria-label="Panier">♧ <i id="cartCount">0</i></button></div>
+  </header>
+  <nav class="category-nav" id="categoryNav"><a href="#accueil">Accueil</a><a href="#boutique">Boutique</a><a href="#boutique">Vestes</a><a href="#contact">Contact</a></nav>
+  <main id="accueil">
+    <section class="hero"><div class="hero-copy"><p class="eyebrow">LA SÉLECTION DKRSHOP</p><h1>Le style qui<br><em>fait la différence.</em></h1><p>Découvre notre collection et trouve la pièce qui te correspond.</p><a class="dark-btn" href="#boutique">Découvrir la collection</a></div></section>
+    <div class="announcement">NOUVELLE COLLECTION · STYLE & CONFORT · DKRSHOP</div>
+    <section class="shop" id="boutique"><div class="section-head"><div><p class="eyebrow">À NE PAS MANQUER</p><h2>Nos produits</h2></div><span class="product-total" id="productTotal">5 articles</span></div>
+      <div class="filters"><button class="filter active" data-filter="all">Tout voir</button><button class="filter" data-filter="vestes">Vestes</button><button class="filter" data-filter="promo" id="promotions">Promotions</button></div>
+      <div class="product-grid" id="productGrid">
+        <article class="product-card" data-category="vestes promo" data-name="Veste Brésil N*ke verte"><button class="product-image" data-product="vert"><span class="promo">Promotion</span><img src="assets_clean/vert.jpg" alt="Veste Brésil vert menthe"></button><div class="product-info"><p>VESTE BRÉSIL N*KE VERTE</p><div class="price-line"><span class="old-price">20 000 FCFA</span><span class="price">16 000 FCFA</span></div><button class="view-btn" data-product="vert">Voir le produit</button></div></article>
+        <article class="product-card" data-category="vestes promo" data-name="Veste Brésil N*ke beige"><button class="product-image" data-product="beige"><span class="promo">Promotion</span><img src="assets_clean/beige.jpg" alt="Veste Brésil beige"></button><div class="product-info"><p>VESTE BRÉSIL N*KE BEIGE</p><div class="price-line"><span class="old-price">20 000 FCFA</span><span class="price">16 000 FCFA</span></div><button class="view-btn" data-product="beige">Voir le produit</button></div></article>
+        <article class="product-card" data-category="vestes promo" data-name="Veste Brésil N*ke noire"><button class="product-image" data-product="noir"><span class="promo">Promotion</span><img src="assets_clean/noir.jpg" alt="Veste Brésil noire"></button><div class="product-info"><p>VESTE BRÉSIL N*KE NOIRE</p><div class="price-line"><span class="old-price">20 000 FCFA</span><span class="price">16 000 FCFA</span></div><button class="view-btn" data-product="noir">Voir le produit</button></div></article>
+        <article class="product-card" data-category="vestes promo" data-name="Veste Brésil N*ke rose"><button class="product-image" data-product="rose"><span class="promo">Promotion</span><img src="assets_clean/rose.jpg" alt="Veste Brésil rose"></button><div class="product-info"><p>VESTE BRÉSIL N*KE ROSE</p><div class="price-line"><span class="old-price">20 000 FCFA</span><span class="price">16 000 FCFA</span></div><button class="view-btn" data-product="rose">Voir le produit</button></div></article>
+        <article class="product-card" data-category="vestes promo" data-name="Veste Brésil bleue"><button class="product-image" data-product="bleu"><span class="promo">Promotion</span><img src="assets_clean/bleu.jpg" alt="Veste Brésil bleue"></button><div class="product-info"><p>VESTE BRÉSIL BLEUE</p><div class="price-line"><span class="old-price">20 000 FCFA</span><span class="price">16 000 FCFA</span></div><button class="view-btn" data-product="bleu">Voir le produit</button></div></article>
+      </div>
+    </section>
+    <section class="about" id="about"><p class="eyebrow">L’ESPRIT DKRSHOP</p><h2>Une boutique, plusieurs styles.</h2><p>Des pièces sélectionnées pour associer style et confort au quotidien.</p></section>
+    <section class="benefits"><div><b>✦</b><span>Style & confort</span></div><div><b>↗</b><span>Commande facile</span></div><div><b>♡</b><span>Service client WhatsApp</span></div></section>
+  </main>
+  <footer id="contact"><div class="logo footer-logo">DKR<span>SHOP</span></div><p>Une boutique, plusieurs styles.</p><p class="contact-label">Contactez-nous sur WhatsApp</p><div class="whatsapp-contacts"><a href="https://wa.me/221776216241" target="_blank" rel="noopener">77 621 62 41</a><a href="https://wa.me/221706033042" target="_blank" rel="noopener">70 603 30 42</a></div><small>© 2026 DKRSHOP — Tous droits réservés.</small></footer>
+  <div class="overlay" id="overlay"></div>
+  <aside class="menu-drawer" id="menuDrawer" aria-label="Menu principal">
+    <button class="close" id="closeMenu" aria-label="Fermer le menu">×</button>
+    <a class="logo menu-logo" href="#accueil">DKR<span>SHOP</span></a>
+    <p class="eyebrow menu-kicker">NAVIGATION</p>
+    <nav class="menu-links">
+      <a href="#accueil"><span>01</span> Accueil</a>
+      <a href="#boutique"><span>02</span> Boutique</a>
+      <a href="#promotions"><span>03</span> Promotions</a>
+      <a href="#about"><span>04</span> À propos de nous</a>
+      <a href="#contact"><span>05</span> Contact</a>
+      <button id="menuCartBtn"><span>06</span> Mon panier <b>↗</b></button>
+    </nav>
+    <p class="menu-note">Le style qui fait la différence.</p>
+  </aside>
+  <aside class="drawer" id="drawer"><button class="close" id="closeDrawer">×</button><h3>Votre panier</h3><div id="cartItems"><p class="muted">Votre panier est vide pour le moment.</p></div><div class="cart-bottom"><strong id="cartTotal">Total : 0 FCFA</strong><button class="dark-btn full" id="checkout">Commander</button><div id="whatsappChoices" class="whatsapp-choices" hidden><p>Choisissez le numéro WhatsApp pour envoyer votre commande :</p><a class="dark-btn full" id="orderWhatsApp77" href="#" target="_blank" rel="noopener">77 621 62 41</a><a class="dark-btn full" id="orderWhatsApp70" href="#" target="_blank" rel="noopener">70 603 30 42</a></div></div></aside>
+  <section class="modal" id="productModal" aria-modal="true" role="dialog"><button class="close" id="closeModal">×</button><div class="modal-content"><img id="modalImage" src="assets_clean/rose.jpg" alt="Veste sélectionnée"><div class="modal-details"><p class="eyebrow">DKRSHOP · COLLECTION BRÉSIL</p><h2 id="modalTitle">Veste Brésil</h2><div class="price-line"><span class="old-price">20 000 FCFA</span><span class="price">16 000 FCFA</span></div><p class="muted">Veste à capuche, fermeture zippée et manches longues.</p><label for="sizeSelect">Taille</label><select id="sizeSelect"><option value="XS">XS</option><option value="S">S</option><option value="M" selected>M</option><option value="L">L</option><option value="XL">XL</option><option value="2XL">2XL</option></select><label for="quantity">Quantité</label><div class="quantity"><button id="minus">−</button><input id="quantity" type="number" min="1" max="20" value="1"><button id="plus">+</button></div><button class="dark-btn full" id="addCart">Ajouter au panier</button><p class="tiny">La commande sera confirmée avec le vendeur sur WhatsApp.</p></div></div></section>
+  <script src="script.js"></script>
+</body></html>
